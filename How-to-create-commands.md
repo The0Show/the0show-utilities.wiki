@@ -5,3 +5,4 @@ Commands are seperate files in the `commands` folder. To create a command, creat
 <br>`args`: This tells the command handler that arguments are reqiured for your command. This is not required to use `usage`.
 <br>`usage`: Show how to use your command. This appears in the help command, or when someone doesn't use your command correctly.
 <br>`cooldown`: This tells the command handler how many second a user has to wait to use your command again.
+<br>`userPermissions`: This tells the command handler what permissions the user needs to run your command. You can [read the documentation](https://discord.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags) for the list of permission flags.
