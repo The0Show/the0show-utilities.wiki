@@ -10,4 +10,4 @@ Commands are seperate files in the `commands` folder. To create a command, creat
 <br>`userPermissions`: This tells the command handler what permissions the user needs to run your command. You can [read the documentation](https://discord.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags) for the list of permission flags.
 <br><br>
 ### Using Async Functions
-You may have realized that using `await` throws an error for not using an async function. In order to use async functions, create a new async function above `modules.export`. An example can be found in the `ping` command.
+You may have realized that using `await` throws an error for not using an async function. In order to use async functions, create a new async function above `modules.export`. An example can be found in the [ping command.](https://github.com/The0Show/the0show-utilities/blob/main/commands/ping.js)
